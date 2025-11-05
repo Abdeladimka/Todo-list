@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sticky Notes Todo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Sticky Notes Todo</h1>
+        <p class="lead">Add tasks like sticky notes with due dates!</p>
+      </div>
+      <div id="today"></div>
+    </header>
+
+    <form id="addForm" class="add-task">
+      <input id="taskInput" type="text" placeholder="Add a new task..." />
+      <input id="dateInput" type="date" />
+      <button class="add" type="submit">Add</button>
+    </form>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <div class="counts">
+      <div id="itemsLeft">0 items left</div>
+      <div>
+        <button id="clearCompleted">Clear completed</button>
+        <button id="clearAll">Clear all</button>
+      </div>
+    </div>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
